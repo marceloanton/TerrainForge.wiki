@@ -343,7 +343,7 @@ Todos los atajos son reasignables en la pestaña TECLAS. Destacados:
 - **Página de Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Repositorio GitHub:** https://github.com/marceloanton/TerrainForge
 - **Donaciones:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Changelog:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Changelog:** [Changelog](Changelog)
 
 ---
 

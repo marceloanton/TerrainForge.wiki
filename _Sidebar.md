@@ -37,5 +37,5 @@
 
 - [Roadmap](Roadmap)
 - [Thunderstore](https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/)
-- [Changelog](https://github.com/marceloanton/TerrainForge/blob/main/CHANGELOG.md)
+- [Changelog](Changelog)
 - [Repository](https://github.com/marceloanton/TerrainForge)

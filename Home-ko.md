@@ -343,7 +343,7 @@ SETTINGS → "Raise/Lower falloff"에서 구성합니다:
 - **Thunderstore 페이지:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub 저장소:** https://github.com/marceloanton/TerrainForge
 - **후원:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Changelog:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Changelog:** [Changelog](Changelog)
 
 ---
 

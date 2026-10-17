@@ -343,7 +343,7 @@ All shortcuts are rebindable in the KEYS tab. Highlights:
 - **Thunderstore page:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub repository:** https://github.com/marceloanton/TerrainForge
 - **Donations:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Changelog:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Changelog:** [Changelog](Changelog)
 
 ---
 

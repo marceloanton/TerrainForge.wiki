@@ -343,7 +343,7 @@
 - **Страница Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Репозиторий GitHub:** https://github.com/marceloanton/TerrainForge
 - **Пожертвования:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Список изменений:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Список изменений:** [Changelog](Changelog)
 
 ---
 

@@ -343,7 +343,7 @@ Wszystkie skróty są przypisywalne na zakładce KLAWISZE. Najważniejsze:
 - **Strona Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Repozytorium GitHub:** https://github.com/marceloanton/TerrainForge
 - **Dotacje:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Dziennik zmian:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Dziennik zmian:** [Changelog](Changelog)
 
 ---
 

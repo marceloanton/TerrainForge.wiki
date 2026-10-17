@@ -343,7 +343,7 @@ Tous les raccourcis sont réassignables dans l'onglet TOUCHES. Points clés :
 - **Page Thunderstore :** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Dépôt GitHub :** https://github.com/marceloanton/TerrainForge
 - **Dons :** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Changelog :** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Changelog :** [Changelog](Changelog)
 
 ---
 

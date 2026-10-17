@@ -343,7 +343,7 @@ Alle Tastenkürzel sind im TASTEN-Tab neu belegbar. Highlights:
 - **Thunderstore-Seite:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub-Repository:** https://github.com/marceloanton/TerrainForge
 - **Spenden:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Changelog:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Changelog:** [Changelog](Changelog)
 
 ---
 

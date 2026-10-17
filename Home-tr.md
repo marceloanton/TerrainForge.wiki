@@ -343,7 +343,7 @@ Tüm kısayollar TUŞLAR sekmesinde yeniden atanabilir. Öne çıkanlar:
 - **Thunderstore sayfası:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub deposu:** https://github.com/marceloanton/TerrainForge
 - **Bağışlar:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Değişiklik günlüğü:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Değişiklik günlüğü:** [Changelog](Changelog)
 
 ---
 

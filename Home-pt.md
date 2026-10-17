@@ -343,7 +343,7 @@ Todos os atalhos são reatribuíveis na aba TECLAS. Destaques:
 - **Página no Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Repositório no GitHub:** https://github.com/marceloanton/TerrainForge
 - **Doações:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **Changelog:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **Changelog:** [Changelog](Changelog)
 
 ---
 

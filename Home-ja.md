@@ -343,7 +343,7 @@
 - **Thunderstore ページ:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub リポジトリ:** https://github.com/marceloanton/TerrainForge
 - **寄付:** [cafecito.app/byrka](https://cafecito.app/byrka)
-- **変更履歴:** [CHANGELOG.md](../blob/main/CHANGELOG.md)
+- **変更履歴:** [Changelog](Changelog)
 
 ---
 
