@@ -1,12 +1,12 @@
 # Wiki TerrainForge
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · *Polski* · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · *Polski* · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## Spis treści
 
-1. [Instalacja](#-instalacja)
+[Overview](Overview) · 1. [Instalacja](#-instalacja)
 2. [Szybki start](#-szybki-start)
 3. [Sterowanie](#-sterowanie)
 4. [Operacje](#-operacje)
@@ -24,7 +24,7 @@
 
 ## 📥 Instalacja
 
-### Wymagania
+[Overview](Overview) · ### Wymagania
 - **BepInEx 5** (x64, Mono) na kliencie i serwerze. Użytkownicy Thunderstore już go mają.
 - **Jotunn** (`ValheimModding-Jotunn`) — rejestruje niestandardowe narzędzie. Jest wymieniony w `manifest.json`; Thunderstore instaluje go automatycznie.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Szybki start
 
-1. Dołącz do świata. **Różdżka TerrainForge** (klon Młota) zostaje automatycznie przyznana i założona.
+[Overview](Overview) · 1. Dołącz do świata. **Różdżka TerrainForge** (klon Młota) zostaje automatycznie przyznana i założona.
 2. Naciśnij `F5`, aby otworzyć menu (lub kliknij przycisk **TerrainForge** w menu pauzy `ESC`).
 3. Załóż różdżkę, jeśli nie jest założona.
 4. Wyceluj w teren i przytrzymaj **prawy przycisk myszy** (`Mouse1`), aby rzeźbić.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Sterowanie
 
-| Akcja | Domyślny klawisz | Opis |
+[Overview](Overview) · | Akcja | Domyślny klawisz | Opis |
 |-------|------------------|------|
 | Zastosuj pędzel | Przytrzymaj `Mouse1` (prawy przycisk myszy) | Rzeźbi teren pod celownikiem |
 | Promień + | `=` lub `Ctrl`+Rolka | Zwiększa promień pędzla |
@@ -86,7 +86,7 @@
 
 ## 🔄 Operacje
 
-| Operacja | Opis |
+[Overview](Overview) · | Operacja | Opis |
 |----------|------|
 | **Wyrównaj** | Wyrównuje do wskazanej wysokości (Shift = na wysokości twoich stóp). Stała wysokość przez Kroplomierz (`G`) lub pole tekstowe USTAWIEŃ. |
 | **Podnieś** | Podnosi teren o `RaiseDelta` na zastosowanie. Tryb opadania nadaje mu kształt. |
@@ -102,7 +102,7 @@
 
 ## 📐 Kształty
 
-Przełączaj klawiszem `.`. Wszystkie obsługują cofanie.
+[Overview](Overview) · Przełączaj klawiszem `.`. Wszystkie obsługują cofanie.
 
 | Kształt | Zaznaczanie | Zastosowanie |
 |---------|-------------|--------------|
@@ -119,7 +119,7 @@ Przełączaj klawiszem `.`. Wszystkie obsługują cofanie.
 
 ## ⚙️ Tryby opadania (Podnoszenie/Obniżanie)
 
-Konfiguracja w USTAWIENIACH → "Opadanie Raise/Lower":
+[Overview](Overview) · Konfiguracja w USTAWIENIACH → "Opadanie Raise/Lower":
 
 | Tryb | Zachowanie |
 |------|------------|
@@ -132,18 +132,18 @@ Konfiguracja w USTAWIENIACH → "Opadanie Raise/Lower":
 
 ## 🧱 Stemple (Kopiuj/Wklej)
 
-Potężna funkcja do replikowania struktur terenu.
+[Overview](Overview) · Potężna funkcja do replikowania struktur terenu.
 
 ### Selekcja prostokątem (zalecane)
 
-1. Ustaw kształt na `Prostokąt` (klawisz `.`).
+[Overview](Overview) · 1. Ustaw kształt na `Prostokąt` (klawisz `.`).
 2. Naciśnij Zastosuj (`Mouse1`) **raz**, aby zaznaczyć róg **A** (to **nie** wykonuje żadnej edycji).
 3. Wyceluj w róg **B** (wystarczy przesunąć kamerę).
 4. Naciśnij `Ctrl+Shift+C` → kopiuje dokładnie ten prostokąt, **przycięty do zaznaczenia** (nie przeciąga całych kafelków 64 m ani nietkniętego terenu wokół). Znacznik rogu A jest zużywany po udanym kopiowaniu.
 
 ### Przebieg pracy
 
-1. **Zaznacz obszar**: użyj dowolnego kształtu (Koło, Prostokąt, Linia, Wielokąt, Rampa) — lub selekcji prostokątem powyżej.
+[Overview](Overview) · 1. **Zaznacz obszar**: użyj dowolnego kształtu (Koło, Prostokąt, Linia, Wielokąt, Rampa) — lub selekcji prostokątem powyżej.
 2. **Kopiuj**: `Ctrl+Shift+C` → "Skopiowano stempel: X kafelków" (schowek w RAM).
 3. **Podgląd wklejania**: `Ctrl+Shift+V` → widmowa siatka w miejscu celownika.
    - `Q`/`E` = obrót ±15°
@@ -178,7 +178,7 @@ Potężna funkcja do replikowania struktur terenu.
 
 ## 💾 Migawki (Backupy)
 
-Pełny backup/przywracanie terenu.
+[Overview](Overview) · Pełny backup/przywracanie terenu.
 
 ### Zapisywanie
 1. USTAWIENIA → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Pełny backup/przywracanie terenu.
 
 ## 💾 Profile
 
-Zapisuj/wczytuj pełne konfiguracje pędzla.
+[Overview](Overview) · Zapisuj/wczytuj pełne konfiguracje pędzla.
 
 - USTAWIENIA → **PROFILE**.
 - Nazwa + **Zapisz** → promień, miękkość, operacja, kształt, farba, tryb rampy, kąt, tryb wygładzania, raise delta, siła farby, falloff, shore offset.
@@ -212,7 +212,7 @@ Zapisuj/wczytuj pełne konfiguracje pędzla.
 
 ## 🌐 Języki
 
-**15 opcji:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — domyślnie `Auto`.
+[Overview](Overview) · **15 opcji:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — domyślnie `Auto`.
 
 ### Auto-Wykrywanie
 - Domyślne `Auto` wykrywa język gry przez reflection: `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Przetłumaczone strony wiki: [English](Home) · [Español](Home-es) · [Françai
 
 ## 🌍 Wieloosobowość
 
-### Wymagania
+[Overview](Overview) · ### Wymagania
 - **Mod na kliencie ORAZ serwerze** dla edycji większych niż ±8 m i poprawnej replikacji.
 - `UnlockDeltaLimit` również na serwerze, w przeciwnym razie serwer ogranicza teren.
 
@@ -254,7 +254,7 @@ Gdy serwer uruchamia mod, jego sekcja `Server` ma pierwszeństwo:
 
 ## ⚙️ Ustawienia
 
-Plik: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · Plik: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### Ogólne
 | Ustawienie | Domyślnie | Opis |
@@ -322,7 +322,7 @@ Wszystkie skróty są przypisywalne na zakładce KLAWISZE. Najważniejsze:
 
 ## 🐛 Rozwiązywanie problemów
 
-| Problem | Rozwiązanie |
+[Overview](Overview) · | Problem | Rozwiązanie |
 |---------|-------------|
 | **Menu się nie pojawia / niewidoczny kursor** | Zamknij grę. Usuń `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` i `%APPDATA%\Thunderstore Mod Manager\PackageCache\`. Uruchom ponownie TMM, sprawdź aktualizacje. |
 | **Aktualizacja nie pojawia się w TMM** | TMM → Settings → "Refresh mod list" (Ctrl+R). Zamknij/otwórz ponownie TMM. Sprawdź właściwy profil. |
@@ -340,7 +340,7 @@ Wszystkie skróty są przypisywalne na zakładce KLAWISZE. Najważniejsze:
 
 ## 🔗 Linki
 
-- **Strona Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Strona Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Repozytorium GitHub:** https://github.com/marceloanton/TerrainForge
 - **Dotacje:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Dziennik zmian:** [Changelog](Changelog)

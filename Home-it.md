@@ -1,12 +1,12 @@
 # Wiki di TerrainForge
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · *Italiano*
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · *Italiano*
 
 ---
 
 ## Indice
 
-1. [Installazione](#-installazione)
+[Overview](Overview) · 1. [Installazione](#-installazione)
 2. [Avvio Rapido](#-avvio-rapido)
 3. [Comandi](#-comandi)
 4. [Operazioni](#-operazioni)
@@ -24,7 +24,7 @@
 
 ## 📥 Installazione
 
-### Requisiti
+[Overview](Overview) · ### Requisiti
 - **BepInEx 5** (x64, Mono) su client e server. Gli utenti Thunderstore ce l'hanno già.
 - **Jotunn** (`ValheimModding-Jotunn`) — registra lo strumento personalizzato. È elencato in `manifest.json`; Thunderstore lo installa automaticamente.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Avvio Rapido
 
-1. Entra in un mondo. La **Bacchetta TerrainForge** (un clone del Martello) viene fornita ed equipaggiata automaticamente.
+[Overview](Overview) · 1. Entra in un mondo. La **Bacchetta TerrainForge** (un clone del Martello) viene fornita ed equipaggiata automaticamente.
 2. Premi `F5` per aprire il menu (o clicca il pulsante **TerrainForge** nel menu di pausa `ESC`).
 3. Equipaggia la bacchetta se non lo è.
 4. Mira al terreno e tieni premuto il **clic destro** (`Mouse1`) per scolpire.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Comandi
 
-| Azione | Tasto predefinito | Descrizione |
+[Overview](Overview) · | Azione | Tasto predefinito | Descrizione |
 |--------|-------------------|-------------|
 | Applica pennello | Tieni premuto `Mouse1` (clic destro) | Scolpisce il terreno sotto il mirino |
 | Raggio + | `=` o `Ctrl`+Rotellina | Aumenta il raggio del pennello |
@@ -86,7 +86,7 @@
 
 ## 🔄 Operazioni
 
-| Operazione | Descrizione |
+[Overview](Overview) · | Operazione | Descrizione |
 |-----------|-------------|
 | **Appiattisci** | Livella all'altezza mirata (Shift = ai tuoi piedi). Altezza fissa tramite il Contagocce (`G`) o la casella di testo in IMPOSTAZIONI. |
 | **Alza** | Alza il terreno di `RaiseDelta` per applicazione. La modalità di caduta ne definisce la forma. |
@@ -102,7 +102,7 @@
 
 ## 📐 Forme
 
-Scorri con il tasto `.`. Tutte supportano l'annullamento.
+[Overview](Overview) · Scorri con il tasto `.`. Tutte supportano l'annullamento.
 
 | Forma | Marcatura | Caso d'uso |
 |-------|---------|----------|
@@ -119,7 +119,7 @@ Scorri con il tasto `.`. Tutte supportano l'annullamento.
 
 ## ⚙️ Modalità di Caduta (Alza/Abbassa)
 
-Config in IMPOSTAZIONI → "Caduta Raise/Lower":
+[Overview](Overview) · Config in IMPOSTAZIONI → "Caduta Raise/Lower":
 
 | Modalità | Comportamento |
 |------|----------|
@@ -132,18 +132,18 @@ Config in IMPOSTAZIONI → "Caduta Raise/Lower":
 
 ## 🧱 Stamps (Copia/Incolla)
 
-Una funzione potente per replicare strutture del terreno.
+[Overview](Overview) · Una funzione potente per replicare strutture del terreno.
 
 ### Selezione rettangolare (consigliata)
 
-1. Imposta la forma su `Rectangle` (tasto `.`).
+[Overview](Overview) · 1. Imposta la forma su `Rectangle` (tasto `.`).
 2. Premi Applica (`Mouse1`) **una volta** per marcare l'angolo **A** (questo **non** apporta alcuna modifica).
 3. Mira all'angolo **B** (basta muovere la telecamera).
 4. Premi `Ctrl+Shift+C` → copia esattamente quel rettangolo, **ritagliato alla selezione** (non trascina interi tile da 64 m né il terreno non toccato attorno). La marcatura dell'angolo A viene consumata dopo una copia riuscita.
 
 ### Flusso di lavoro
 
-1. **Marca l'area**: usa una qualsiasi forma (Cerchio, Rett, Linea, Poli, Rampa) — o la selezione rettangolare qui sopra.
+[Overview](Overview) · 1. **Marca l'area**: usa una qualsiasi forma (Cerchio, Rett, Linea, Poli, Rampa) — o la selezione rettangolare qui sopra.
 2. **Copia**: `Ctrl+Shift+C` → "Stamp copiato: X tile" (appunti in RAM).
 3. **Anteprima Incolla**: `Ctrl+Shift+V` → wireframe fantasma sul mirino.
    - `Q`/`E` = ruota ±15°
@@ -178,7 +178,7 @@ Una funzione potente per replicare strutture del terreno.
 
 ## 💾 Snapshots (Backup)
 
-Backup/ripristino completo del terreno.
+[Overview](Overview) · Backup/ripristino completo del terreno.
 
 ### Salva
 1. IMPOSTAZIONI → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Backup/ripristino completo del terreno.
 
 ## 💾 Profili
 
-Salva/carica configurazioni complete del pennello.
+[Overview](Overview) · Salva/carica configurazioni complete del pennello.
 
 - IMPOSTAZIONI → **PROFILES**.
 - Nome + **Salva** → raggio, morbidezza, op, forma, pittura, modalità rampa, angolo, modalità levigatura, raise delta, intensità pittura, falloff, shore offset.
@@ -212,7 +212,7 @@ Salva/carica configurazioni complete del pennello.
 
 ## 🌐 Lingue
 
-**15 opzioni:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — predefinito `Auto`.
+[Overview](Overview) · **15 opzioni:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — predefinito `Auto`.
 
 ### Auto-Detect
 - Il default `Auto` rileva la lingua del gioco tramite reflection: `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Pagine wiki tradotte: [English](Home) · [Español](Home-es) · [Français](Home
 
 ## 🌍 Multigiocatore
 
-### Requisiti
+[Overview](Overview) · ### Requisiti
 - **Mod su client E server** per modifiche superiori a ±8 m e una corretta replicazione.
 - `UnlockDeltaLimit` anche sul server, altrimenti il server limita il terreno.
 
@@ -254,7 +254,7 @@ Quando il server esegue la mod, la sua sezione `Server` prevale:
 
 ## ⚙️ Impostazioni
 
-File: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · File: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### Generale
 | Impostazione | Default | Descrizione |
@@ -322,7 +322,7 @@ Tutte le scorciatoie sono riassegnabili nella scheda TASTI. In evidenza:
 
 ## 🐛 Risoluzione dei Problemi
 
-| Problema | Soluzione |
+[Overview](Overview) · | Problema | Soluzione |
 |----------|----------|
 | **Il menu non appare / cursore invisibile** | Chiudi il gioco. Elimina `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` e `%APPDATA%\Thunderstore Mod Manager\PackageCache\`. Riavvia TMM, controlla gli aggiornamenti. |
 | **L'aggiornamento non compare in TMM** | TMM → Settings → "Refresh mod list" (Ctrl+R). Chiudi/riapri TMM. Verifica il profilo corretto. |
@@ -340,7 +340,7 @@ Tutte le scorciatoie sono riassegnabili nella scheda TASTI. In evidenza:
 
 ## 🔗 Link
 
-- **Pagina Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Pagina Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Repository GitHub:** https://github.com/marceloanton/TerrainForge
 - **Donazioni:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Changelog:** [Changelog](Changelog)

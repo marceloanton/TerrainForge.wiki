@@ -1,12 +1,12 @@
 # TerrainForge Wiki
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · *Türkçe* · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · *Türkçe* · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## İçindekiler
 
-1. [Kurulum](#-kurulum)
+[Overview](Overview) · 1. [Kurulum](#-kurulum)
 2. [Hızlı Başlangıç](#-hızlı-başlangıç)
 3. [Kontroller](#-kontroller)
 4. [İşlemler](#-işlemler)
@@ -24,7 +24,7 @@
 
 ## 📥 Kurulum
 
-### Gereksinimler
+[Overview](Overview) · ### Gereksinimler
 - **BepInEx 5** (x64, Mono) istemci ve sunucuda. Thunderstore kullanıcılarında zaten vardır.
 - **Jotunn** (`ValheimModding-Jotunn`) — özel aracı kaydeder. `manifest.json` içinde listelenir; Thunderstore otomatik kurar.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Hızlı Başlangıç
 
-1. Bir dünyaya katılın. **TerrainForge Asası** (Çekicin bir klonu) otomatik olarak verilir ve kuşanılır.
+[Overview](Overview) · 1. Bir dünyaya katılın. **TerrainForge Asası** (Çekicin bir klonu) otomatik olarak verilir ve kuşanılır.
 2. Menüyü açmak için `F5` tuşuna basın (veya `ESC` duraklatma menüsündeki **TerrainForge** düğmesine tıklayın).
 3. Kuşanılı değilse asayı kuşanın.
 4. Araziye nişan alın ve şekillendirmek için **sağ tık** (`Mouse1`) tuşunu basılı tutun.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Kontroller
 
-| Eylem | Varsayılan tuş | Açıklama |
+[Overview](Overview) · | Eylem | Varsayılan tuş | Açıklama |
 |--------|-------------|-------------|
 | Fırçayı uygula | `Mouse1` basılı tut (Sağ Tık) | Nişangah altındaki araziyi şekillendirir |
 | Yarıçap + | `=` veya `Ctrl`+Tekerlek | Fırça yarıçapını artırır |
@@ -86,7 +86,7 @@
 
 ## 🔄 İşlemler
 
-| İşlem | Açıklama |
+[Overview](Overview) · | İşlem | Açıklama |
 |-----------|-------------|
 | **Düzleştir** | Hedeflenen yüksekliğe düzler (Shift = ayaklarınızda). Damlalık (`G`) veya AYARLAR metin kutusu üzerinden sabit yükseklik. |
 | **Yükselt** | Araziyi uygulama başına `RaiseDelta` kadar yükseltir. Düşüş modu şeklini verir. |
@@ -102,7 +102,7 @@
 
 ## 📐 Şekiller
 
-`.` tuşuyla geçiş yapın. Hepsi geri almayı destekler.
+[Overview](Overview) · `.` tuşuyla geçiş yapın. Hepsi geri almayı destekler.
 
 | Şekil | İşaretleme | Kullanım alanı |
 |-------|---------|----------|
@@ -119,7 +119,7 @@
 
 ## ⚙️ Düşüş Modları (Yükselt/Alçalt)
 
-AYARLAR → "Yükselt/Alçalt düşüşü" içinde yapılandırma:
+[Overview](Overview) · AYARLAR → "Yükselt/Alçalt düşüşü" içinde yapılandırma:
 
 | Mod | Davranış |
 |------|----------|
@@ -132,18 +132,18 @@ AYARLAR → "Yükselt/Alçalt düşüşü" içinde yapılandırma:
 
 ## 🧱 Stamps (Kopyala/Yapıştır)
 
-Arazi yapılarını çoğaltmak için güçlü bir özellik.
+[Overview](Overview) · Arazi yapılarını çoğaltmak için güçlü bir özellik.
 
 ### Dikdörtgen seçimi (önerilir)
 
-1. Şekli `Dikdörtgen` olarak ayarlayın (`.` tuşu).
+[Overview](Overview) · 1. Şekli `Dikdörtgen` olarak ayarlayın (`.` tuşu).
 2. Köşe **A**'yı işaretlemek için Uygula'ya (`Mouse1`) **bir kez** basın (bu **hiçbir** düzenleme yapmaz).
 3. Köşe **B**'ye nişan alın (yalnızca kamerayı hareket ettirin).
 4. `Ctrl+Shift+C` basın → tam olarak o dikdörtgeni kopyalar, **seçime kırpılmış** olarak (çevresindeki 64 m'lik döşemelerin tamamını veya dokunulmamış zemini sürüklemez). A köşe işareti başarılı bir kopyalamadan sonra tüketilir.
 
 ### İş akışı
 
-1. **Alanı işaretleyin**: herhangi bir şekil kullanın (Daire, Dikt, Çizgi, Çokgen, Rampa) — ya da yukarıdaki dikdörtgen seçimi.
+[Overview](Overview) · 1. **Alanı işaretleyin**: herhangi bir şekil kullanın (Daire, Dikt, Çizgi, Çokgen, Rampa) — ya da yukarıdaki dikdörtgen seçimi.
 2. **Kopyala**: `Ctrl+Shift+C` → "Stamp kopyalandı: X döşeme" (RAM panosu).
 3. **Yapıştırma önizlemesi**: `Ctrl+Shift+V` → nişangahta hayalet tel kafes.
    - `Q`/`E` = ±15° döndür
@@ -178,7 +178,7 @@ Arazi yapılarını çoğaltmak için güçlü bir özellik.
 
 ## 💾 Snapshots (Yedekler)
 
-Tam arazi yedekleme/geri yükleme.
+[Overview](Overview) · Tam arazi yedekleme/geri yükleme.
 
 ### Kaydet
 1. AYARLAR → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Tam arazi yedekleme/geri yükleme.
 
 ## 💾 Profiller
 
-Eksiksiz fırça yapılandırmalarını kaydedin/yükleyin.
+[Overview](Overview) · Eksiksiz fırça yapılandırmalarını kaydedin/yükleyin.
 
 - AYARLAR → **PROFILES**.
 - Ad + **Kaydet** → yarıçap, yumuşaklık, işlem, şekil, boya, rampa modu, açı, yumuşatma modu, yükseltme deltası, boya gücü, düşüş, kıyı payı.
@@ -212,7 +212,7 @@ Eksiksiz fırça yapılandırmalarını kaydedin/yükleyin.
 
 ## 🌐 Diller
 
-**15 seçenek:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — varsayılan `Auto`.
+[Overview](Overview) · **15 seçenek:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — varsayılan `Auto`.
 
 ### Otomatik Algılama
 - Varsayılan `Auto`, oyun dilini yansıma (reflection) ile algılar: `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Eksiksiz fırça yapılandırmalarını kaydedin/yükleyin.
 
 ## 🌍 Çok Oyunculu
 
-### Gereksinimler
+[Overview](Overview) · ### Gereksinimler
 - **İstemci VE sunucuda mod** ±8 m'den büyük düzenlemeler ve doğru replikasyon için.
 - Sunucuda da `UnlockDeltaLimit`, aksi halde sunucu araziyi kısıtlar.
 
@@ -254,7 +254,7 @@ Sunucu modu çalıştırdığında, `Server` bölümü kazanır:
 
 ## ⚙️ Ayarlar
 
-Dosya: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · Dosya: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### Genel
 | Ayar | Varsayılan | Açıklama |
@@ -322,7 +322,7 @@ Tüm kısayollar TUŞLAR sekmesinde yeniden atanabilir. Öne çıkanlar:
 
 ## 🐛 Sorun Giderme
 
-| Sorun | Çözüm |
+[Overview](Overview) · | Sorun | Çözüm |
 |-------|----------|
 | **Menü görünmüyor / görünmez imleç** | Oyunu kapatın. `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` ve `%APPDATA%\Thunderstore Mod Manager\PackageCache\` dizinlerini silin. TMM'i yeniden başlatın, güncellemeleri kontrol edin. |
 | **Güncelleme TMM'de görünmüyor** | TMM → Settings → "Refresh mod list" (Ctrl+R). TMM'i kapatıp yeniden açın. Doğru profili doğrulayın. |
@@ -340,7 +340,7 @@ Tüm kısayollar TUŞLAR sekmesinde yeniden atanabilir. Öne çıkanlar:
 
 ## 🔗 Bağlantılar
 
-- **Thunderstore sayfası:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Thunderstore sayfası:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub deposu:** https://github.com/marceloanton/TerrainForge
 - **Bağışlar:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Değişiklik günlüğü:** [Changelog](Changelog)

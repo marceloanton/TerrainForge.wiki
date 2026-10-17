@@ -1,12 +1,12 @@
 # TerrainForge Wiki
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · *Deutsch* · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · *Deutsch* · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## Inhaltsverzeichnis
 
-1. [Installation](#-installation)
+[Overview](Overview) · 1. [Installation](#-installation)
 2. [Schnellstart](#-schnellstart)
 3. [Steuerung](#-steuerung)
 4. [Operationen](#-operationen)
@@ -24,7 +24,7 @@
 
 ## 📥 Installation
 
-### Anforderungen
+[Overview](Overview) · ### Anforderungen
 - **BepInEx 5** (x64, Mono) auf Client und Server. Thunderstore-Nutzer haben es bereits.
 - **Jotunn** (`ValheimModding-Jotunn`) — registriert das benutzerdefinierte Werkzeug. Es steht in `manifest.json`; Thunderstore installiert es automatisch.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Schnellstart
 
-1. Betrete eine Welt. Der **TerrainForge-Stab** (ein Hammer-Klon) wird automatisch übergeben und ausgerüstet.
+[Overview](Overview) · 1. Betrete eine Welt. Der **TerrainForge-Stab** (ein Hammer-Klon) wird automatisch übergeben und ausgerüstet.
 2. Drücke `F5`, um das Menü zu öffnen (oder klicke im `ESC`-Pausenmenü auf die Schaltfläche **TerrainForge**).
 3. Rüste den Stab aus, falls er nicht ausgerüstet ist.
 4. Ziele auf das Gelände und halte die **rechte Maustaste** (`Mouse1`) gedrückt, um zu formen.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Steuerung
 
-| Aktion | Standardtaste | Beschreibung |
+[Overview](Overview) · | Aktion | Standardtaste | Beschreibung |
 |--------|-------------|-------------|
 | Pinsel anwenden | `Mouse1` halten (Rechtsklick) | Formt das Gelände unter dem Fadenkreuz |
 | Radius + | `=` oder `Ctrl`+Mausrad | Erhöht den Pinselradius |
@@ -86,7 +86,7 @@
 
 ## 🔄 Operationen
 
-| Operation | Beschreibung |
+[Overview](Overview) · | Operation | Beschreibung |
 |-----------|-------------|
 | **Einebnen** | Nivelliert auf die angezielte Höhe (Shift = auf deine Füße). Feste Höhe über die Pipette (`G`) oder das EINSTELLUNGEN-Textfeld. |
 | **Anheben** | Hebt das Gelände um `RaiseDelta` pro Anwendung. Der Abfallmodus gibt die Form vor. |
@@ -102,7 +102,7 @@
 
 ## 📐 Formen
 
-Wechsle mit der Taste `.`. Alle unterstützen Rückgängig.
+[Overview](Overview) · Wechsle mit der Taste `.`. Alle unterstützen Rückgängig.
 
 | Form | Markierung | Anwendungsfall |
 |-------|---------|----------|
@@ -119,7 +119,7 @@ Wechsle mit der Taste `.`. Alle unterstützen Rückgängig.
 
 ## ⚙️ Abfallmodi (Anheben/Absenken)
 
-Config in EINSTELLUNGEN → „Raise/Lower falloff“:
+[Overview](Overview) · Config in EINSTELLUNGEN → „Raise/Lower falloff“:
 
 | Modus | Verhalten |
 |------|----------|
@@ -132,18 +132,18 @@ Config in EINSTELLUNGEN → „Raise/Lower falloff“:
 
 ## 🧱 Stamps (Kopieren/Einfügen)
 
-Eine leistungsstarke Funktion zum Replizieren von Geländestrukturen.
+[Overview](Overview) · Eine leistungsstarke Funktion zum Replizieren von Geländestrukturen.
 
 ### Rechteck-Auswahl (empfohlen)
 
-1. Stelle die Form auf `Rechteck` (Taste `.`).
+[Overview](Overview) · 1. Stelle die Form auf `Rechteck` (Taste `.`).
 2. Drücke Anwenden (`Mouse1`) **einmal**, um die Ecke **A** zu markieren (dies nimmt **keine** Bearbeitung vor).
 3. Ziele auf die Ecke **B** (bewege einfach die Kamera).
 4. Drücke `Ctrl+Shift+C` → kopiert genau dieses Rechteck, **auf die Auswahl zugeschnitten** (es zieht keine ganzen 64-m-Tiles oder unberührten Boden darum herum mit). Die A-Markierung wird nach einer erfolgreichen Kopie verbraucht.
 
 ### Workflow
 
-1. **Markiere den Bereich**: Nutze eine beliebige Form (Kreis, Rechteck, Linie, Poly, Rampe) — oder die obige Rechteck-Auswahl.
+[Overview](Overview) · 1. **Markiere den Bereich**: Nutze eine beliebige Form (Kreis, Rechteck, Linie, Poly, Rampe) — oder die obige Rechteck-Auswahl.
 2. **Kopieren**: `Ctrl+Shift+C` → „Stamp kopiert: X Tiles“ (RAM-Zwischenablage).
 3. **Einfüge-Vorschau**: `Ctrl+Shift+V` → Geister-Drahtgitter am Fadenkreuz.
    - `Q`/`E` = um ±15° drehen
@@ -178,7 +178,7 @@ Eine leistungsstarke Funktion zum Replizieren von Geländestrukturen.
 
 ## 💾 Snapshots (Backups)
 
-Vollständiges Gelände-Backup/Restore.
+[Overview](Overview) · Vollständiges Gelände-Backup/Restore.
 
 ### Speichern
 1. EINSTELLUNGEN → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Vollständiges Gelände-Backup/Restore.
 
 ## 💾 Profile
 
-Speichern/Laden vollständiger Pinselkonfigurationen.
+[Overview](Overview) · Speichern/Laden vollständiger Pinselkonfigurationen.
 
 - EINSTELLUNGEN → **PROFILES**.
 - Name + **Speichern** → Radius, Weichheit, Op, Form, Bemalung, Rampenmodus, Winkel, Glättungsmodus, Raise-Delta, Bemalstärke, Falloff, Shore-Offset.
@@ -212,7 +212,7 @@ Speichern/Laden vollständiger Pinselkonfigurationen.
 
 ## 🌐 Sprachen
 
-**15 Optionen:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — Standard `Auto`.
+[Overview](Overview) · **15 Optionen:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — Standard `Auto`.
 
 ### Auto-Erkennung
 - Der Standard `Auto` erkennt die Spielsprache via Reflection: `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Speichern/Laden vollständiger Pinselkonfigurationen.
 
 ## 🌍 Mehrspieler
 
-### Anforderungen
+[Overview](Overview) · ### Anforderungen
 - **Mod auf Client UND Server** für Bearbeitungen größer als ±8 m und eine korrekte Replikation.
 - `UnlockDeltaLimit` auch auf dem Server, sonst begrenzt der Server das Gelände.
 
@@ -254,7 +254,7 @@ Wenn der Server den Mod ausführt, gewinnt seine `Server`-Sektion:
 
 ## ⚙️ Einstellungen
 
-Datei: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · Datei: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### Allgemein
 | Einstellung | Standard | Beschreibung |
@@ -322,7 +322,7 @@ Alle Tastenkürzel sind im TASTEN-Tab neu belegbar. Highlights:
 
 ## 🐛 Fehlerbehebung
 
-| Problem | Lösung |
+[Overview](Overview) · | Problem | Lösung |
 |-------|----------|
 | **Menü erscheint nicht / unsichtbarer Cursor** | Schließe das Spiel. Lösche `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\DeinProfil\BepInEx\plugins\TerrainForge\` und `%APPDATA%\Thunderstore Mod Manager\PackageCache\`. Starte TMM neu, prüfe Updates. |
 | **Update erscheint nicht in TMM** | TMM → Settings → „Refresh mod list“ (Ctrl+R). TMM schließen/neu öffnen. Prüfe das richtige Profil. |
@@ -340,7 +340,7 @@ Alle Tastenkürzel sind im TASTEN-Tab neu belegbar. Highlights:
 
 ## 🔗 Links
 
-- **Thunderstore-Seite:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Thunderstore-Seite:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub-Repository:** https://github.com/marceloanton/TerrainForge
 - **Spenden:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Changelog:** [Changelog](Changelog)

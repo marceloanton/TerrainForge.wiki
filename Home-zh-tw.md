@@ -1,12 +1,12 @@
 # TerrainForge Wiki
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · *繁體中文* · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · *繁體中文* · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## 目錄
 
-1. [安裝](#-安裝)
+[Overview](Overview) · 1. [安裝](#-安裝)
 2. [快速開始](#-快速開始)
 3. [控制](#-控制)
 4. [操作](#-操作)
@@ -24,7 +24,7 @@
 
 ## 📥 安裝
 
-### 需求
+[Overview](Overview) · ### 需求
 - **BepInEx 5**（x64、Mono）安裝於客戶端與伺服器。Thunderstore 使用者已內建。
 - **Jotunn**（`ValheimModding-Jotunn`）— 註冊自訂工具。它列於 `manifest.json`；Thunderstore 會自動安裝。
 
@@ -41,7 +41,7 @@
 
 ## 🚀 快速開始
 
-1. 加入一個世界。**TerrainForge 法杖**（鐵鎚的複製品）會自動給予並裝備。
+[Overview](Overview) · 1. 加入一個世界。**TerrainForge 法杖**（鐵鎚的複製品）會自動給予並裝備。
 2. 按 `F5` 開啟選單（或點擊 `ESC` 暫停選單中的 **TerrainForge** 按鈕）。
 3. 若法杖尚未裝備，請裝備它。
 4. 瞄準地形並按住 **右鍵**（`Mouse1`）進行雕塑。
@@ -53,7 +53,7 @@
 
 ## ⌨️ 控制
 
-| 動作 | 預設按鍵 | 說明 |
+[Overview](Overview) · | 動作 | 預設按鍵 | 說明 |
 |--------|-------------|-------------|
 | 套用筆刷 | 按住 `Mouse1`（右鍵） | 在準心下方雕塑地形 |
 | 半徑 + | `=` 或 `Ctrl`+滾輪 | 增加筆刷半徑 |
@@ -86,7 +86,7 @@
 
 ## 🔄 操作
 
-| 操作 | 說明 |
+[Overview](Overview) · | 操作 | 說明 |
 |-----------|-------------|
 | **整平** | 整平至瞄準的高度（Shift = 在腳下）。透過取色器（`G`）或設定的文字方塊固定高度。 |
 | **升高** | 每次套用將地形升高 `RaiseDelta`。由衰減模式塑形。 |
@@ -102,7 +102,7 @@
 
 ## 📐 形狀
 
-以 `.` 鍵循環。全部支援復原。
+[Overview](Overview) · 以 `.` 鍵循環。全部支援復原。
 
 | 形狀 | 標記 | 用途 |
 |-------|---------|----------|
@@ -119,7 +119,7 @@
 
 ## ⚙️ 衰減模式（升高/降低）
 
-於設定 → 「升高/降低衰減」中配置：
+[Overview](Overview) · 於設定 → 「升高/降低衰減」中配置：
 
 | 模式 | 行為 |
 |------|----------|
@@ -132,18 +132,18 @@
 
 ## 🧱 印記（複製/貼上）
 
-用於複製地形結構的強大功能。
+[Overview](Overview) · 用於複製地形結構的強大功能。
 
 ### 矩形選取（推薦）
 
-1. 將形狀設為 `矩形`（按鍵 `.`）。
+[Overview](Overview) · 1. 將形狀設為 `矩形`（按鍵 `.`）。
 2. 按一次套用（`Mouse1`）標記角落 **A**（這**不會**進行任何編輯）。
 3. 瞄準角落 **B**（只需移動相機）。
 4. 按 `Ctrl+Shift+C` → 精確複製該矩形，**裁切至選取範圍**（不會拖曳整個 64 m tiles 或周圍未觸及的地面）。成功複製後 A 角標記會被消耗。
 
 ### 工作流程
 
-1. **標記區域**：使用任意形狀（圓形、矩形、線、多邊形、斜坡）— 或上述的矩形選取。
+[Overview](Overview) · 1. **標記區域**：使用任意形狀（圓形、矩形、線、多邊形、斜坡）— 或上述的矩形選取。
 2. **複製**：`Ctrl+Shift+C` → 「Stamp copied: X tiles」（RAM 剪貼簿）。
 3. **貼上預覽**：`Ctrl+Shift+V` → 準心處的幽靈線框。
    - `Q`/`E` = 旋轉 ±15°
@@ -178,7 +178,7 @@
 
 ## 💾 快照（備份）
 
-完整的地形備份/還原。
+[Overview](Overview) · 完整的地形備份/還原。
 
 ### 儲存
 1. 設定 → **快照**。
@@ -200,7 +200,7 @@
 
 ## 💾 設定檔
 
-儲存/載入完整的筆刷配置。
+[Overview](Overview) · 儲存/載入完整的筆刷配置。
 
 - 設定 → **設定檔**。
 - 名稱 + **儲存** → 半徑、柔和度、操作、形狀、塗裝、斜坡模式、角度、平滑模式、升高增量、塗裝強度、衰減、海岸偏移。
@@ -212,7 +212,7 @@
 
 ## 🌐 語言
 
-**15 個選項：** `Auto`、`English`、`Español`、`Français`、`Deutsch`、`Русский`、`中文`、`繁體中文`、`日本語`、`한국어`、`Polski`、`Português`、`Türkçe`、`Українська`、`Italiano` — 預設 `Auto`。
+[Overview](Overview) · **15 個選項：** `Auto`、`English`、`Español`、`Français`、`Deutsch`、`Русский`、`中文`、`繁體中文`、`日本語`、`한국어`、`Polski`、`Português`、`Türkçe`、`Українська`、`Italiano` — 預設 `Auto`。
 
 ### 自動偵測
 - 預設的 `Auto` 透過反射偵測遊戲語言：`Localization.instance.GetSelectedLanguage()`。
@@ -233,7 +233,7 @@
 
 ## 🌍 多人遊戲
 
-### 需求
+[Overview](Overview) · ### 需求
 - **客戶端與伺服器皆需安裝模組**，以進行大於 ±8 m 的編輯並正確同步。
 - 伺服器也需 `UnlockDeltaLimit`，否則伺服器會夾限地形。
 
@@ -254,7 +254,7 @@
 
 ## ⚙️ 設定
 
-檔案：`BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · 檔案：`BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### 一般
 | 設定 | 預設 | 說明 |
@@ -322,7 +322,7 @@
 
 ## 🐛 疑難排解
 
-| 問題 | 解決方法 |
+[Overview](Overview) · | 問題 | 解決方法 |
 |-------|----------|
 | **選單未出現 / 游標不可見** | 關閉遊戲。刪除 `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` 與 `%APPDATA%\Thunderstore Mod Manager\PackageCache\`。重新啟動 TMM，檢查更新。 |
 | **TMM 未顯示更新** | TMM → Settings → 「Refresh mod list」（Ctrl+R）。關閉/重新開啟 TMM。確認正確的設定檔。 |
@@ -340,7 +340,7 @@
 
 ## 🔗 連結
 
-- **Thunderstore 頁面：** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Thunderstore 頁面：** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub 儲存庫：** https://github.com/marceloanton/TerrainForge
 - **贊助：** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **更新日誌：** [Changelog](Changelog)

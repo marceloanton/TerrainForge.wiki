@@ -1,12 +1,12 @@
 # Wiki do TerrainForge
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · *Português* · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · *Português* · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## Índice
 
-1. [Instalação](#-instalação)
+[Overview](Overview) · 1. [Instalação](#-instalação)
 2. [Início Rápido](#-início-rápido)
 3. [Controles](#-controles)
 4. [Operações](#-operações)
@@ -24,7 +24,7 @@
 
 ## 📥 Instalação
 
-### Requisitos
+[Overview](Overview) · ### Requisitos
 - **BepInEx 5** (x64, Mono) no cliente e no servidor. Usuários do Thunderstore já o possuem.
 - **Jotunn** (`ValheimModding-Jotunn`) — registra a ferramenta personalizada. Está listado em `manifest.json`; o Thunderstore o instala automaticamente.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Início Rápido
 
-1. Entre em um mundo. A **Varinha TerrainForge** (clone do Martelo) é entregue e equipada automaticamente.
+[Overview](Overview) · 1. Entre em um mundo. A **Varinha TerrainForge** (clone do Martelo) é entregue e equipada automaticamente.
 2. Pressione `F5` para abrir o menu (ou clique no botão **TerrainForge** no menu de pausa `ESC`).
 3. Equipe a varinha se ela não estiver equipada.
 4. Mire no terreno e segure o **clique direito** (`Mouse1`) para esculpir.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Controles
 
-| Ação | Tecla padrão | Descrição |
+[Overview](Overview) · | Ação | Tecla padrão | Descrição |
 |--------|-------------|-------------|
 | Aplicar pincel | Segurar `Mouse1` (clique direito) | Esculpe o terreno sob a mira |
 | Raio + | `=` ou `Ctrl`+Roda | Aumenta o raio do pincel |
@@ -86,7 +86,7 @@
 
 ## 🔄 Operações
 
-| Operação | Descrição |
+[Overview](Overview) · | Operação | Descrição |
 |-----------|-------------|
 | **Aplanar** | Nivela até a altura apontada (Shift = aos seus pés). Altura fixa via Conta-gotas (`G`) ou a caixa de texto de CONFIGURAÇÕES. |
 | **Levantar** | Eleva o terreno em `RaiseDelta` por aplicação. O modo de queda dá forma a ele. |
@@ -102,7 +102,7 @@
 
 ## 📐 Formas
 
-Alterne com a tecla `.`. Todas suportam desfazer.
+[Overview](Overview) · Alterne com a tecla `.`. Todas suportam desfazer.
 
 | Forma | Marcação | Caso de uso |
 |-------|---------|----------|
@@ -119,7 +119,7 @@ Alterne com a tecla `.`. Todas suportam desfazer.
 
 ## ⚙️ Modos de Queda (Levantar/Baixar)
 
-Configuração em CONFIGURAÇÕES → "Queda de Raise/Lower":
+[Overview](Overview) · Configuração em CONFIGURAÇÕES → "Queda de Raise/Lower":
 
 | Modo | Comportamento |
 |------|----------|
@@ -132,18 +132,18 @@ Configuração em CONFIGURAÇÕES → "Queda de Raise/Lower":
 
 ## 🧱 Stamps (Copiar/Colar)
 
-Uma função poderosa para replicar estruturas de terreno.
+[Overview](Overview) · Uma função poderosa para replicar estruturas de terreno.
 
 ### Seleção por retângulo (recomendada)
 
-1. Defina a forma como `Retângulo` (tecla `.`).
+[Overview](Overview) · 1. Defina a forma como `Retângulo` (tecla `.`).
 2. Pressione Aplicar (`Mouse1`) **uma vez** para marcar o canto **A** (isso **não** faz edição alguma).
 3. Mire no canto **B** (apenas mova a câmera).
 4. Pressione `Ctrl+Shift+C` → copia exatamente aquele retângulo, **recortado à seleção** (não arrasta blocos inteiros de 64 m nem o terreno intocado ao redor). A marca do canto A é consumida após uma cópia bem-sucedida.
 
 ### Fluxo de trabalho
 
-1. **Marque a área**: use qualquer forma (Círculo, Ret, Linha, Poli, Rampa) — ou a seleção por retângulo acima.
+[Overview](Overview) · 1. **Marque a área**: use qualquer forma (Círculo, Ret, Linha, Poli, Rampa) — ou a seleção por retângulo acima.
 2. **Copiar**: `Ctrl+Shift+C` → "Stamp copiado: X tiles" (área de transferência na RAM).
 3. **Preview de colagem**: `Ctrl+Shift+V` → wireframe fantasma na mira.
    - `Q`/`E` = rotacionar ±15°
@@ -178,7 +178,7 @@ Uma função poderosa para replicar estruturas de terreno.
 
 ## 💾 Snapshots (Backups)
 
-Backup/restauração completa do terreno.
+[Overview](Overview) · Backup/restauração completa do terreno.
 
 ### Salvar
 1. CONFIGURAÇÕES → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Backup/restauração completa do terreno.
 
 ## 💾 Perfis
 
-Salvar/carregar configurações completas de pincel.
+[Overview](Overview) · Salvar/carregar configurações completas de pincel.
 
 - CONFIGURAÇÕES → **PERFIS**.
 - Nome + **Salvar** → raio, suavidade, op, forma, pintura, modo de rampa, ângulo, modo de suavização, raise delta, força de pintura, falloff, shore offset.
@@ -212,7 +212,7 @@ Salvar/carregar configurações completas de pincel.
 
 ## 🌐 Idiomas
 
-**15 opções:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — padrão `Auto`.
+[Overview](Overview) · **15 opções:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — padrão `Auto`.
 
 ### Auto-Detect
 - O `Auto` padrão detecta o idioma do jogo via reflection: `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Páginas da wiki traduzidas: [English](Home) · [Español](Home-es) · [Françai
 
 ## 🌍 Multijogador
 
-### Requisitos
+[Overview](Overview) · ### Requisitos
 - **Mod no cliente E no servidor** para edições maiores que ±8 m e replicação correta.
 - `UnlockDeltaLimit` também no servidor, caso contrário o servidor limita o terreno.
 
@@ -254,7 +254,7 @@ Quando o servidor roda o mod, sua seção `Server` prevalece:
 
 ## ⚙️ Configurações
 
-Arquivo: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · Arquivo: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### Geral
 | Setting | Padrão | Descrição |
@@ -322,7 +322,7 @@ Todos os atalhos são reatribuíveis na aba TECLAS. Destaques:
 
 ## 🐛 Solução de Problemas
 
-| Problema | Solução |
+[Overview](Overview) · | Problema | Solução |
 |-------|----------|
 | **O menu não aparece / cursor invisível** | Feche o jogo. Exclua `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\SeuPerfil\BepInEx\plugins\TerrainForge\` e `%APPDATA%\Thunderstore Mod Manager\PackageCache\`. Reinicie o TMM, verifique as atualizações. |
 | **Atualização não aparece no TMM** | TMM → Settings → "Refresh mod list" (Ctrl+R). Feche/reabra o TMM. Verifique o perfil correto. |
@@ -340,7 +340,7 @@ Todos os atalhos são reatribuíveis na aba TECLAS. Destaques:
 
 ## 🔗 Links
 
-- **Página no Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Página no Thunderstore:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Repositório no GitHub:** https://github.com/marceloanton/TerrainForge
 - **Doações:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Changelog:** [Changelog](Changelog)

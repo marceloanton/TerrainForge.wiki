@@ -1,12 +1,12 @@
 # TerrainForge Wiki
 
-*English* · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · *English* · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## Table of Contents
 
-1. [Installation](#-installation)
+[Overview](Overview) · 1. [Installation](#-installation)
 2. [Quick Start](#-quick-start)
 3. [Controls](#-controls)
 4. [Operations](#-operations)
@@ -24,7 +24,7 @@
 
 ## 📥 Installation
 
-### Requirements
+[Overview](Overview) · ### Requirements
 - **BepInEx 5** (x64, Mono) on client and server. Thunderstore users already have it.
 - **Jotunn** (`ValheimModding-Jotunn`) — registers the custom tool. It is listed in `manifest.json`; Thunderstore installs it automatically.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Quick Start
 
-1. Join a world. The **TerrainForge Rod** (a Hammer clone) is given and equipped automatically.
+[Overview](Overview) · 1. Join a world. The **TerrainForge Rod** (a Hammer clone) is given and equipped automatically.
 2. Press `F5` to open the menu (or click the **TerrainForge** button in the `ESC` pause menu).
 3. Equip the rod if it is not equipped.
 4. Aim at the terrain and hold **right-click** (`Mouse1`) to sculpt.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Controls
 
-| Action | Default key | Description |
+[Overview](Overview) · | Action | Default key | Description |
 |--------|-------------|-------------|
 | Apply brush | Hold `Mouse1` (Right Click) | Sculpts terrain under the crosshair |
 | Radius + | `=` or `Ctrl`+Wheel | Increases brush radius |
@@ -86,7 +86,7 @@
 
 ## 🔄 Operations
 
-| Operation | Description |
+[Overview](Overview) · | Operation | Description |
 |-----------|-------------|
 | **Flatten** | Levels to the aimed height (Shift = at your feet). Fixed height via the Eyedropper (`G`) or the SETTINGS textbox. |
 | **Raise** | Raises terrain by `RaiseDelta` per application. The falloff mode shapes it. |
@@ -102,7 +102,7 @@
 
 ## 📐 Shapes
 
-Cycle with the `.` key. All support undo.
+[Overview](Overview) · Cycle with the `.` key. All support undo.
 
 | Shape | Marking | Use case |
 |-------|---------|----------|
@@ -119,7 +119,7 @@ Cycle with the `.` key. All support undo.
 
 ## ⚙️ Falloff Modes (Raise/Lower)
 
-Config in SETTINGS → "Raise/Lower falloff":
+[Overview](Overview) · Config in SETTINGS → "Raise/Lower falloff":
 
 | Mode | Behavior |
 |------|----------|
@@ -132,18 +132,18 @@ Config in SETTINGS → "Raise/Lower falloff":
 
 ## 🧱 Stamps (Copy/Paste)
 
-A powerful feature for replicating terrain structures.
+[Overview](Overview) · A powerful feature for replicating terrain structures.
 
 ### Rectangle selection (recommended)
 
-1. Set the shape to `Rectangle` (key `.`).
+[Overview](Overview) · 1. Set the shape to `Rectangle` (key `.`).
 2. Press Apply (`Mouse1`) **once** to mark corner **A** (this makes **no** edit).
 3. Aim at corner **B** (just move the camera).
 4. Press `Ctrl+Shift+C` → copies exactly that rectangle, **cropped to the selection** (it does not drag whole 64 m tiles or untouched ground around it). The corner A mark is consumed after a successful copy.
 
 ### Workflow
 
-1. **Mark the area**: use any shape (Circle, Rect, Line, Poly, Ramp) — or the rectangle selection above.
+[Overview](Overview) · 1. **Mark the area**: use any shape (Circle, Rect, Line, Poly, Ramp) — or the rectangle selection above.
 2. **Copy**: `Ctrl+Shift+C` → "Stamp copied: X tiles" (RAM clipboard).
 3. **Paste preview**: `Ctrl+Shift+V` → ghost wireframe at the crosshair.
    - `Q`/`E` = rotate ±15°
@@ -178,7 +178,7 @@ A powerful feature for replicating terrain structures.
 
 ## 💾 Snapshots (Backups)
 
-Full terrain backup/restore.
+[Overview](Overview) · Full terrain backup/restore.
 
 ### Save
 1. SETTINGS → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Full terrain backup/restore.
 
 ## 💾 Profiles
 
-Save/load complete brush configurations.
+[Overview](Overview) · Save/load complete brush configurations.
 
 - SETTINGS → **PROFILES**.
 - Name + **Save** → radius, softness, op, shape, paint, ramp mode, angle, smooth mode, raise delta, paint strength, falloff, shore offset.
@@ -212,7 +212,7 @@ Save/load complete brush configurations.
 
 ## 🌐 Languages
 
-**15 options:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — default `Auto`.
+[Overview](Overview) · **15 options:** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — default `Auto`.
 
 ### Auto-Detect
 - The default `Auto` detects the game language via reflection: `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Translated wiki pages: [English](Home) · [Español](Home-es) · [Français](Hom
 
 ## 🌍 Multiplayer
 
-### Requirements
+[Overview](Overview) · ### Requirements
 - **Mod on client AND server** for edits greater than ±8 m and correct replication.
 - `UnlockDeltaLimit` on the server too, otherwise the server clamps terrain.
 
@@ -254,7 +254,7 @@ When the server runs the mod, its `Server` section wins:
 
 ## ⚙️ Settings
 
-File: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · File: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### General
 | Setting | Default | Description |
@@ -322,7 +322,7 @@ All shortcuts are rebindable in the KEYS tab. Highlights:
 
 ## 🐛 Troubleshooting
 
-| Issue | Solution |
+[Overview](Overview) · | Issue | Solution |
 |-------|----------|
 | **Menu does not appear / invisible cursor** | Close the game. Delete `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` and `%APPDATA%\Thunderstore Mod Manager\PackageCache\`. Restart TMM, check updates. |
 | **Update not showing in TMM** | TMM → Settings → "Refresh mod list" (Ctrl+R). Close/reopen TMM. Verify the correct profile. |
@@ -340,7 +340,7 @@ All shortcuts are rebindable in the KEYS tab. Highlights:
 
 ## 🔗 Links
 
-- **Thunderstore page:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Thunderstore page:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub repository:** https://github.com/marceloanton/TerrainForge
 - **Donations:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Changelog:** [Changelog](Changelog)

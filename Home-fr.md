@@ -1,12 +1,12 @@
 # Wiki TerrainForge
 
-[English](Home) · [Español](Home-es) · *Français* · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · *Français* · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## Sommaire
 
-1. [Installation](#-installation)
+[Overview](Overview) · 1. [Installation](#-installation)
 2. [Démarrage Rapide](#-démarrage-rapide)
 3. [Contrôles](#-contrôles)
 4. [Opérations](#-opérations)
@@ -24,7 +24,7 @@
 
 ## 📥 Installation
 
-### Prérequis
+[Overview](Overview) · ### Prérequis
 - **BepInEx 5** (x64, Mono) sur le client et le serveur. Les utilisateurs de Thunderstore l'ont déjà.
 - **Jotunn** (`ValheimModding-Jotunn`) — enregistre l'outil personnalisé. Il est listé dans `manifest.json` ; Thunderstore l'installe automatiquement.
 
@@ -41,7 +41,7 @@
 
 ## 🚀 Démarrage Rapide
 
-1. Rejoignez un monde. La **Baguette TerrainForge** (un clone du marteau) est donnée et équipée automatiquement.
+[Overview](Overview) · 1. Rejoignez un monde. La **Baguette TerrainForge** (un clone du marteau) est donnée et équipée automatiquement.
 2. Appuyez sur `F5` pour ouvrir le menu (ou cliquez sur le bouton **TerrainForge** dans le menu pause `ESC`).
 3. Équipez la baguette si elle ne l'est pas.
 4. Visez le terrain et maintenez le **clic droit** (`Mouse1`) pour sculpter.
@@ -53,7 +53,7 @@
 
 ## ⌨️ Contrôles
 
-| Action | Touche par défaut | Description |
+[Overview](Overview) · | Action | Touche par défaut | Description |
 |--------|-------------------|-------------|
 | Appliquer la brosse | Maintenir `Mouse1` (clic droit) | Sculpte le terrain sous le viseur |
 | Rayon + | `=` ou `Ctrl`+molette | Augmente le rayon de la brosse |
@@ -86,7 +86,7 @@
 
 ## 🔄 Opérations
 
-| Opération | Description |
+[Overview](Overview) · | Opération | Description |
 |-----------|-------------|
 | **Aplatir** | Nivelle à la hauteur visée (Shift = à vos pieds). Hauteur fixe via la Pipette (`G`) ou le champ de RÉGLAGES. |
 | **Monter** | Élève le terrain de `RaiseDelta` par application. Le mode d'atténuation lui donne sa forme. |
@@ -102,7 +102,7 @@
 
 ## 📐 Formes
 
-Défilez avec la touche `.`. Toutes prennent en charge l'annulation.
+[Overview](Overview) · Défilez avec la touche `.`. Toutes prennent en charge l'annulation.
 
 | Forme | Marquage | Cas d'usage |
 |-------|----------|-------------|
@@ -119,7 +119,7 @@ Défilez avec la touche `.`. Toutes prennent en charge l'annulation.
 
 ## ⚙️ Modes d'Atténuation (Monter/Descendre)
 
-Config dans RÉGLAGES → « Atténuation Monter/Descendre » :
+[Overview](Overview) · Config dans RÉGLAGES → « Atténuation Monter/Descendre » :
 
 | Mode | Comportement |
 |------|----------------|
@@ -132,18 +132,18 @@ Config dans RÉGLAGES → « Atténuation Monter/Descendre » :
 
 ## 🧱 Stamps (Copier/Coller)
 
-Une fonctionnalité puissante pour répliquer des structures de terrain.
+[Overview](Overview) · Une fonctionnalité puissante pour répliquer des structures de terrain.
 
 ### Sélection par rectangle (recommandée)
 
-1. Réglez la forme sur `Rectangle` (touche `.`).
+[Overview](Overview) · 1. Réglez la forme sur `Rectangle` (touche `.`).
 2. Appuyez sur Appliquer (`Mouse1`) **une fois** pour marquer le coin **A** (cela n'effectue **aucune** modification).
 3. Visez le coin **B** (déplacez simplement la caméra).
 4. Appuyez sur `Ctrl+Shift+C` → copie exactement ce rectangle, **recadré sur la sélection** (il n'emporte pas des tuiles entières de 64 m ni le terrain non touché autour). La marque du coin A est consommée après une copie réussie.
 
 ### Flux de travail
 
-1. **Marquez la zone** : utilisez n'importe quelle forme (Cercle, Rect, Ligne, Poly, Rampe) — ou la sélection par rectangle ci-dessus.
+[Overview](Overview) · 1. **Marquez la zone** : utilisez n'importe quelle forme (Cercle, Rect, Ligne, Poly, Rampe) — ou la sélection par rectangle ci-dessus.
 2. **Copier** : `Ctrl+Shift+C` → « Stamp copié : X tuiles » (presse-papiers en RAM).
 3. **Aperçu du collage** : `Ctrl+Shift+V` → filaire fantôme au viseur.
    - `Q`/`E` = rotation ±15°
@@ -178,7 +178,7 @@ Une fonctionnalité puissante pour répliquer des structures de terrain.
 
 ## 💾 Snapshots (Backups)
 
-Sauvegarde/restauration complète du terrain.
+[Overview](Overview) · Sauvegarde/restauration complète du terrain.
 
 ### Enregistrer
 1. RÉGLAGES → **SNAPSHOTS**.
@@ -200,7 +200,7 @@ Sauvegarde/restauration complète du terrain.
 
 ## 💾 Profils
 
-Enregistrez/chargez des configurations complètes de brosse.
+[Overview](Overview) · Enregistrez/chargez des configurations complètes de brosse.
 
 - RÉGLAGES → **PROFILS**.
 - Nom + **Enregistrer** → rayon, douceur, op, forme, peinture, mode de rampe, angle, mode de lissage, raise delta, force de peinture, falloff, shore offset.
@@ -212,7 +212,7 @@ Enregistrez/chargez des configurations complètes de brosse.
 
 ## 🌐 Langues
 
-**15 options :** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — par défaut `Auto`.
+[Overview](Overview) · **15 options :** `Auto`, `English`, `Español`, `Français`, `Deutsch`, `Русский`, `中文`, `繁體中文`, `日本語`, `한국어`, `Polski`, `Português`, `Türkçe`, `Українська`, `Italiano` — par défaut `Auto`.
 
 ### Détection automatique
 - Le `Auto` par défaut détecte la langue du jeu via réflexion : `Localization.instance.GetSelectedLanguage()`.
@@ -233,7 +233,7 @@ Pages wiki traduites : [English](Home) · [Español](Home-es) · [Français](Hom
 
 ## 🌍 Multijoueur
 
-### Prérequis
+[Overview](Overview) · ### Prérequis
 - **Mod sur le client ET le serveur** pour les modifications supérieures à ±8 m et une réplication correcte.
 - `UnlockDeltaLimit` aussi sur le serveur, sinon le serveur limite le terrain.
 
@@ -254,7 +254,7 @@ Lorsque le serveur exécute le mod, sa section `Server` l'emporte :
 
 ## ⚙️ Configuration
 
-Fichier : `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · Fichier : `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### Général
 | Réglage | Défaut | Description |
@@ -322,7 +322,7 @@ Tous les raccourcis sont réassignables dans l'onglet TOUCHES. Points clés :
 
 ## 🐛 Dépannage
 
-| Problème | Solution |
+[Overview](Overview) · | Problème | Solution |
 |----------|----------|
 | **Le menu n'apparaît pas / curseur invisible** | Fermez le jeu. Supprimez `%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` et `%APPDATA%\Thunderstore Mod Manager\PackageCache\`. Redémarrez TMM, vérifiez les mises à jour. |
 | **Mise à jour absente dans TMM** | TMM → Settings → « Refresh mod list » (Ctrl+R). Fermez/rouvrez TMM. Vérifiez le bon profil. |
@@ -340,7 +340,7 @@ Tous les raccourcis sont réassignables dans l'onglet TOUCHES. Points clés :
 
 ## 🔗 Liens
 
-- **Page Thunderstore :** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Page Thunderstore :** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **Dépôt GitHub :** https://github.com/marceloanton/TerrainForge
 - **Dons :** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **Changelog :** [Changelog](Changelog)

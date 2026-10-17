@@ -1,12 +1,12 @@
 # TerrainForge ウィキ
 
-[English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · *日本語* · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
+[Overview](Overview) · [English](Home) · [Español](Home-es) · [Français](Home-fr) · [Deutsch](Home-de) · [Русский](Home-ru) · [中文](Home-zh) · [繁體中文](Home-zh-tw) · *日本語* · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Türkçe](Home-tr) · [Українська](Home-uk) · [Italiano](Home-it)
 
 ---
 
 ## 目次
 
-1. [インストール](#-インストール)
+[Overview](Overview) · 1. [インストール](#-インストール)
 2. [クイックスタート](#-クイックスタート)
 3. [キー操作](#-キー操作)
 4. [操作](#-操作)
@@ -24,7 +24,7 @@
 
 ## 📥 インストール
 
-### 要件
+[Overview](Overview) · ### 要件
 - **BepInEx 5**（x64、Mono）をクライアントとサーバーの両方に。Thunderstore のユーザーはすでに導入済みです。
 - **Jotunn**（`ValheimModding-Jotunn`）— カスタムツールを登録します。`manifest.json` に記載されており、Thunderstore が自動でインストールします。
 
@@ -41,7 +41,7 @@
 
 ## 🚀 クイックスタート
 
-1. ワールドに参加します。**TerrainForge の杖**（ハンマーのクローン）が自動的に付与され、装備されます。
+[Overview](Overview) · 1. ワールドに参加します。**TerrainForge の杖**（ハンマーのクローン）が自動的に付与され、装備されます。
 2. `F5` を押してメニューを開きます（または `ESC` ポーズメニューの **TerrainForge** ボタンをクリック）。
 3. 杖を装備していない場合は装備します。
 4. 地形を狙い、**右クリック**（`Mouse1`）を押し続けて掘削します。
@@ -53,7 +53,7 @@
 
 ## ⌨️ キー操作
 
-| 操作 | 既定キー | 説明 |
+[Overview](Overview) · | 操作 | 既定キー | 説明 |
 |--------|-------------|-------------|
 | ブラシを適用 | `Mouse1`（右クリック）を押し続ける | クロスヘア下の地形を掘削します |
 | 半径 + | `=` または `Ctrl`+ホイール | ブラシ半径を拡大します |
@@ -86,7 +86,7 @@
 
 ## 🔄 操作
 
-| 操作 | 説明 |
+[Overview](Overview) · | 操作 | 説明 |
 |-----------|-------------|
 | **平坦化** | 狙った高さに水平化します（Shift = 足元）。スポイト（`G`）または設定のテキストボックスで高さを固定できます。 |
 | **上昇** | 1 回の適用ごとに地形を `RaiseDelta` だけ持ち上げます。フォールオフモードが形状を決めます。 |
@@ -102,7 +102,7 @@
 
 ## 📐 形状
 
-`.` キーで切り替えます。すべて元に戻すに対応しています。
+[Overview](Overview) · `.` キーで切り替えます。すべて元に戻すに対応しています。
 
 | 形状 | マーク方法 | 用途 |
 |-------|---------|----------|
@@ -119,7 +119,7 @@
 
 ## ⚙️ フォールオフモード (上昇/下降)
 
-設定 → 「Raise/Lower falloff」で構成:
+[Overview](Overview) · 設定 → 「Raise/Lower falloff」で構成:
 
 | モード | 動作 |
 |------|----------|
@@ -132,18 +132,18 @@
 
 ## 🧱 スタンプ (コピー/ペースト)
 
-地形構造を複製するための強力な機能です。
+[Overview](Overview) · 地形構造を複製するための強力な機能です。
 
 ### 矩形選択 (推奨)
 
-1. 形状を `矩形` に設定します（`.` キー）。
+[Overview](Overview) · 1. 形状を `矩形` に設定します（`.` キー）。
 2. 適用（`Mouse1`）を**一度**押して角 **A** をマークします（これで**編集は行われません**）。
 3. 角 **B** を狙います（カメラを動かすだけ）。
 4. `Ctrl+Shift+C` を押す → その矩形を正確に、**選択範囲に切り抜いて**コピーします（64 m のタイル全体や周囲の未編集の地面を巻き込みません）。コピーに成功すると角 A のマークは消費されます。
 
 ### ワークフロー
 
-1. **領域をマーク**: 任意の形状（円、矩形、線、多角形、ランプ）を使用 — または上記の矩形選択。
+[Overview](Overview) · 1. **領域をマーク**: 任意の形状（円、矩形、線、多角形、ランプ）を使用 — または上記の矩形選択。
 2. **コピー**: `Ctrl+Shift+C` → 「Stamp copied: X tiles」（RAM クリップボード）。
 3. **貼り付けプレビュー**: `Ctrl+Shift+V` → クロスヘア位置にゴーストワイヤーフレーム。
    - `Q`/`E` = ±15° 回転
@@ -178,7 +178,7 @@
 
 ## 💾 スナップショット (バックアップ)
 
-地形の完全なバックアップ/復元。
+[Overview](Overview) · 地形の完全なバックアップ/復元。
 
 ### 保存
 1. 設定 → **SNAPSHOTS**。
@@ -200,7 +200,7 @@
 
 ## 💾 プロファイル
 
-完全なブラシ構成を保存/読み込みします。
+[Overview](Overview) · 完全なブラシ構成を保存/読み込みします。
 
 - 設定 → **PROFILES**。
 - 名前 + **保存** → 半径、ソフトネス、操作、形状、塗装、ランプモード、角度、スムーズモード、上昇量、塗装強度、フォールオフ、岸オフセット。
@@ -212,7 +212,7 @@
 
 ## 🌐 言語
 
-**15 のオプション:** `Auto`、`English`、`Español`、`Français`、`Deutsch`、`Русский`、`中文`、`繁體中文`、`日本語`、`한국어`、`Polski`、`Português`、`Türkçe`、`Українська`、`Italiano` — 既定は `Auto`。
+[Overview](Overview) · **15 のオプション:** `Auto`、`English`、`Español`、`Français`、`Deutsch`、`Русский`、`中文`、`繁體中文`、`日本語`、`한국어`、`Polski`、`Português`、`Türkçe`、`Українська`、`Italiano` — 既定は `Auto`。
 
 ### 自動検出
 - 既定の `Auto` はリフレクションでゲームの言語を検出します: `Localization.instance.GetSelectedLanguage()`。
@@ -233,7 +233,7 @@
 
 ## 🌍 マルチプレイ
 
-### 要件
+[Overview](Overview) · ### 要件
 - ±8 m を超える編集と正しいレプリケーションには、**クライアントとサーバーの両方に MOD** が必要です。
 - サーバー側にも `UnlockDeltaLimit`、そうでなければサーバーが地形をクランプします。
 
@@ -254,7 +254,7 @@
 
 ## ⚙️ 設定
 
-ファイル: `BepInEx/config/com.terrainforge.valheim.cfg`
+[Overview](Overview) · ファイル: `BepInEx/config/com.terrainforge.valheim.cfg`
 
 ### 一般
 | 設定 | 既定値 | 説明 |
@@ -322,7 +322,7 @@
 
 ## 🐛 トラブルシューティング
 
-| 問題 | 解決策 |
+[Overview](Overview) · | 問題 | 解決策 |
 |-------|----------|
 | **メニューが表示されない / カーソルが見えない** | ゲームを閉じます。`%APPDATA%\Thunderstore Mod Manager\DataFolder\Valheim\profiles\YourProfile\BepInEx\plugins\TerrainForge\` と `%APPDATA%\Thunderstore Mod Manager\PackageCache\` を削除します。TMM を再起動し、更新を確認します。 |
 | **TMM に更新が表示されない** | TMM → Settings → 「Refresh mod list」（Ctrl+R）。TMM を閉じて再度開きます。正しいプロファイルを確認します。 |
@@ -340,7 +340,7 @@
 
 ## 🔗 リンク
 
-- **Thunderstore ページ:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
+[Overview](Overview) · - **Thunderstore ページ:** https://thunderstore.io/c/valheim/p/MRAnalytics/TerrainForge/
 - **GitHub リポジトリ:** https://github.com/marceloanton/TerrainForge
 - **寄付:** [cafecito.app/byrka](https://cafecito.app/byrka)
 - **変更履歴:** [Changelog](Changelog)
