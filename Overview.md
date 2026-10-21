@@ -10,14 +10,11 @@ A free-form terrain brush for Valheim. Flatten, raise, lower, smooth, build **ra
 
 ---
 
-## What's New in 0.3.7
+## What's New in 0.3.6
 
 - F5 now uses a two-row tab layout and operation-specific controls. Ramp mode keeps Two-Point, Fixed-Angle, and Connected Path visible with the relevant width, softness, and angle settings.
 - The connected ramp mode is a continuous path through 3+ marked points; choose **Connected** in the F5 Ramp panel or cycle with `H`.
 - Circular ramps (level ring or height-changing spiral) are proposed for 0.4.0; final behavior remains to be prototyped.
-
-## What's New in 0.3.6
-
 - **Unified operation UI** — F5 glyphs also appear in the Q radial wheel and next to the terrain target, with a compact status card replacing the old long HUD text.
 - **Dedicated Copy/Paste tab** — F5 now has visible copy, paste-preview/confirm, clipboard-history, and saved-stamp controls in one place.
 - Q wheel now includes a separate Copy/Paste mode. Rectangle uses two corners, Line two endpoints, Polygon vertices, and Circle/Square the brush footprint; the HUD prompts for each selection step.

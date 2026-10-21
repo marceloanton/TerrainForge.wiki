@@ -5,9 +5,9 @@
 ---
 
 
-### Novedades de TerrainForge 0.3.7
+### Novedades de TerrainForge 0.3.6
 
-> El wheel Q tiene un modo propio de Copiar/Pegar. Rectángulo marca A y B con Aplicar; Línea marca dos extremos; Polígono suma vértices y copia con doble pulso tras 3+ puntos; Círculo/Cuadrado copian la huella de la brocha. El HUD indica el paso siguiente. Nieve está en Pintar > DeepSnow (mantener Shift para quitarla). F5 congela el movimiento y la cámara local; Esc pausa todo el mundo en una partida individual. 0.3.7: F5 organiza las pestañas en dos filas y muestra controles según la operación. Ramp expone Dos Puntos, Ángulo Fijo y Conectada; la rampa circular queda planificada para 0.4.0.
+> El wheel Q tiene un modo propio de Copiar/Pegar. Rectángulo marca A y B con Aplicar; Línea marca dos extremos; Polígono suma vértices y copia con doble pulso tras 3+ puntos; Círculo/Cuadrado copian la huella de la brocha. El HUD indica el paso siguiente. Nieve está en Pintar > DeepSnow (mantener Shift para quitarla). F5 congela el movimiento y la cámara local; Esc pausa todo el mundo en una partida individual. 0.3.6: F5 organiza las pestañas en dos filas y muestra controles según la operación. Ramp expone Dos Puntos, Ángulo Fijo y Conectada; la rampa circular queda planificada para 0.4.0.
 
 ## Índice
 

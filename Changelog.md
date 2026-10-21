@@ -2,7 +2,7 @@
 
 ---
 
-## [0.3.7] - 2026-10-21
+## [0.3.6] - 2026-10-21
 
 ### Fixed
 - Reworked the F5 panel layout: tabs are split into two rows, window sizing follows screen dimensions, and each operation only shows the controls it uses.
@@ -12,8 +12,6 @@
 
 ### Planned
 - Added **Circular ramps** to the 0.4.0 roadmap: prototype both a level ring/annular terrace and a connected spiral that rises or descends around a center.
-
-## [0.3.6] - 2026-10-17
 
 ### UI
 - Opening the F5 panel now freezes local player input and camera look, dims the game behind the panel, and opens at a larger resolution-aware size.
