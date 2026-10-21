@@ -24,6 +24,22 @@
 - Estamos explorando rampas circulares en dos variantes: un anillo o terraza a nivel, y una espiral conectada que sube o baja alrededor de un centro.
 - También están previstos un fantasma de colocación de blueprints con ajuste a grilla, una vista de contornos mejorada para stamps y un HUD de medición de distancia, área y pendiente. Los detalles pueden cambiar después de prototipar.
 
+## Capturas dentro del juego
+
+La portada siguiente es el arte de actualización 0.3.8. Las capturas muestran el menú F5, la vista previa de una rampa, una rampa terminada y una selección de Restaurar.
+
+| TerrainForge 0.3.8 | Menú de herramientas F5 |
+|---|---|
+| ![Arte de actualización TerrainForge 0.3.8](https://marceloanton.github.io/TerrainForge/terrainforge-update-0.3.8.png) | ![Menú F5 de TerrainForge en Valheim](https://marceloanton.github.io/TerrainForge/images/terrainforge-menu-f5.jpg) |
+
+| Vista previa de rampa | Rampa terminada |
+|---|---|
+| ![Vista previa de rampa TerrainForge](https://marceloanton.github.io/TerrainForge/images/terrainforge-ramp-preview.jpg) | ![Rampa TerrainForge construida en Valheim](https://marceloanton.github.io/TerrainForge/images/terrainforge-ramp-built.jpg) |
+
+| Selección para Restaurar |
+|---|
+| ![Vista previa de selección para Restaurar](https://marceloanton.github.io/TerrainForge/images/terrainforge-restore-preview.jpg) |
+
 ## Índice
 
 1. [Instalación](#-instalación)

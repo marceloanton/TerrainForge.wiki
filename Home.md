@@ -24,6 +24,22 @@
 - Circular ramps are being explored as a level ring/terrace or a connected spiral that gains or loses height around a center.
 - Other planned tools include a blueprint placement ghost with grid snapping, improved stamp contour previews, and a live distance/area/slope measurement HUD. Details may change after prototyping.
 
+## In-game screenshots
+
+The cover below is the 0.3.8 update artwork. Screenshots show the F5 tool menu, ramp preview, a completed ramp, and a Restore selection.
+
+| TerrainForge 0.3.8 | F5 tool menu |
+|---|---|
+| ![TerrainForge 0.3.8 update artwork](https://marceloanton.github.io/TerrainForge/terrainforge-update-0.3.8.png) | ![TerrainForge F5 menu in Valheim](https://marceloanton.github.io/TerrainForge/images/terrainforge-menu-f5.jpg) |
+
+| Ramp preview | Completed ramp |
+|---|---|
+| ![TerrainForge ramp preview in Valheim](https://marceloanton.github.io/TerrainForge/images/terrainforge-ramp-preview.jpg) | ![TerrainForge ramp built in Valheim](https://marceloanton.github.io/TerrainForge/images/terrainforge-ramp-built.jpg) |
+
+| Restore selection |
+|---|
+| ![TerrainForge Restore selection preview](https://marceloanton.github.io/TerrainForge/images/terrainforge-restore-preview.jpg) |
+
 ## Table of Contents
 
 1. [Installation](#-installation)
