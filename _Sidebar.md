@@ -1,6 +1,7 @@
 **TerrainForge Wiki**
 
 - [Overview](Overview)
+- [Project website](https://marceloanton.github.io/TerrainForge/)
 
 - [English](Home)
 - [Español](Home-es)
